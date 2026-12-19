@@ -1,0 +1,22 @@
+.headerCont {
+  padding: 15px 60px;
+  background-color: rgb(0, 0, 0);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  
+}
+
+.navList {
+  display: flex;
+  gap: 20px;
+  list-style-type: none;
+}
+.navItem {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+}
+.logo {
+  font-size: 25px;
+}
